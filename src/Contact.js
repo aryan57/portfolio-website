@@ -14,7 +14,8 @@ export default function Contact() {
 					<ui>
 						<li><a href={config.URL_FACEBOOK}>Facebook</a></li>
 						<li><a href={config.URL_INSTAGRAM}>Instagram</a></li>
-						<li><a href={config.URL_TWITTER}>Twitter</a></li>
+						<li><a href={config.URL_TWITTER}>X (Twitter)</a></li>
+						<li><a href={config.URL_YOUTUBE}>YouTube</a></li>
 						<li><a href={config.URL_GITHUB}>Github</a></li>
 						<li><a href={config.URL_LINKEDIN}>Linkedin</a></li>
 					</ui>
